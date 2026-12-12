@@ -9,3 +9,6 @@
 /bkp/
 
 *.weights
+/.venv
+labels_my-project-name_2026-12-12-03-34-06.zip
+/shuffled_images copy
